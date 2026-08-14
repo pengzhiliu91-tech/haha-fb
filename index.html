@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>哈哈互动 - 海外Facebook账号资源专家</title>
+<meta name="description" content="专注海外Facebook三不限户、三解号、BM、商主页、个人号一站式供应，品质保障，售后无忧">
+<meta property="og:title" content="哈哈互动 - 海外Facebook账号资源专家">
+<meta property="og:description" content="海外三不限户 | 三解号 | BM | 主页 | 个号  货源稳定，售后可靠">
+<meta property="og:type" content="website">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --fb-blue: #1877F2;
+  --fb-dark: #0a0a1a;
+  --fb-card: #16162a;
+  --fb-card2: #1a1a30;
+  --fb-border: #2a2a4a;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0c0;
+  --accent-gold: #FFD700;
+  --accent-green: #42b72a;
+  --accent-red: #ff4757;
+}
+
+body {
+  font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: linear-gradient(180deg, #080818 0%, #0a1428 50%, #080818 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: rgba(8, 8, 24, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--fb-border);
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 64px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1877F2, #00D4FF);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+  border: 2px solid rgba(24,119,242,0.4);
+  box-shadow: 0 0 20px rgba(24,119,242,0.25);
+}
+
+.brand-name { font-size: 18px; font-weight: 700; color: #fff; }
+.brand-sub  { font-size: 12px; color: #555; }
+
+.header-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-contact {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(24,119,242,0.1);
+  border: 1px solid rgba(24,119,242,0.25);
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 12px;
+  color: #6090c0;
+  text-decoration: none;
+}
+
+.header-contact:hover { border-color: var(--fb-blue); color: #fff; }
+
+/* ===== HERO ===== */
+.hero {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 64px 24px 48px;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(24,119,242,0.1);
+  border: 1px solid rgba(24,119,242,0.2);
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 13px;
+  color: #4a9eff;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #ffffff 0%, #a0c4ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #7080a0;
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0 auto 36px;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 36px;
+  margin-bottom: 36px;
+}
+
+.stat { text-align: center; }
+.stat-num { font-size: 28px; font-weight: 800; color: var(--accent-gold); }
+.stat-label { font-size: 12px; color: #555; margin-top: 2px; }
+
+.hero-btns {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px 64px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.section-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--fb-border);
+}
+
+/* ===== PRODUCTS ===== */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.product-card {
+  background: var(--fb-card);
+  border: 1px solid var(--fb-border);
+  border-radius: 16px;
+  padding: 26px 20px;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.product-card:hover {
+  border-color: rgba(24,119,242,0.5);
+  box-shadow: 0 0 30px rgba(24,119,242,0.1);
+  transform: translateY(-2px);
+}
+
+.product-icon {
+  width: 56px; height: 56px;
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 14px;
+}
+
+.product-card h3 {
+  font-size: 16px; font-weight: 700; color: #fff; margin-bottom: 8px;
+}
+
+.product-desc {
+  font-size: 13px; color: #7080a0; line-height: 1.6; margin-bottom: 14px; min-height: 40px;
+}
+
+.product-tags {
+  display: flex; flex-wrap: wrap; gap: 6px; justify-content: center;
+}
+
+.tag {
+  font-size: 11px; padding: 3px 9px; border-radius: 10px;
+  background: rgba(24,119,242,0.1); color: #5080b0;
+  border: 1px solid rgba(24,119,242,0.2);
+}
+
+.price-hint {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.price-hint::before { content: '💬'; }
+
+/* ===== AFTER-SALES ===== */
+.warranty-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.warranty-card {
+  background: var(--fb-card);
+  border: 1px solid var(--fb-border);
+  border-radius: 14px;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.warranty-card.green { border-color: rgba(66,183,42,0.4); background: rgba(66,183,42,0.05); }
+.warranty-card.yellow { border-color: rgba(255,215,0,0.4); background: rgba(255,215,0,0.05); }
+.warranty-card.red { border-color: rgba(255,71,87,0.4); background: rgba(255,71,87,0.05); }
+
+.warranty-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.warranty-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.warranty-desc {
+  font-size: 13px;
+  color: #7080a0;
+  line-height: 1.6;
+}
+
+.warranty-desc .highlight-green { color: #42b72a; font-weight: 600; }
+.warranty-desc .highlight-yellow { color: #FFD700; font-weight: 600; }
+.warranty-desc .highlight-red { color: #ff4757; font-weight: 600; }
+
+/* ===== CONTACT CTA ===== */
+.cta-section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+}
+
+.cta-card {
+  background: linear-gradient(135deg, rgba(24,119,242,0.15) 0%, rgba(0,212,255,0.08) 100%);
+  border: 1px solid rgba(24,119,242,0.3);
+  border-radius: 20px;
+  padding: 48px 40px;
+  text-align: center;
+}
+
+.cta-card h2 {
+  font-size: 26px; font-weight: 800; color: #fff; margin-bottom: 10px;
+}
+
+.cta-card > p {
+  font-size: 15px; color: #7080a0; margin-bottom: 32px;
+}
+
+.cta-btns {
+  display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 14px 28px; border-radius: 30px;
+  font-size: 15px; font-weight: 600; text-decoration: none;
+  transition: all 0.2s; border: none; cursor: pointer; font-family: inherit;
+}
+
+.btn-primary {
+  background: var(--fb-blue); color: #fff;
+  box-shadow: 0 4px 20px rgba(24,119,242,0.35);
+}
+.btn-primary:hover { background: #1557c0; transform: translateY(-1px); }
+
+.btn-tg {
+  background: #29B6F6; color: #fff;
+  box-shadow: 0 4px 20px rgba(41,182,246,0.35);
+}
+.btn-tg:hover { background: #0288D1; transform: translateY(-1px); }
+
+.btn-wechat {
+  background: #07C160; color: #fff;
+  box-shadow: 0 4px 20px rgba(7,193,96,0.35);
+}
+.btn-wechat:hover { background: #05933e; transform: translateY(-1px); }
+
+.btn-secondary {
+  background: rgba(255,255,255,0.07); color: #fff;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+.btn-secondary:hover { background: rgba(255,255,255,0.12); }
+
+.contact-cards {
+  display: flex; justify-content: center; gap: 16px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex; align-items: center; gap: 10px;
+  background: rgba(0,0,0,0.3); border: 1px solid var(--fb-border);
+  border-radius: 12px; padding: 12px 20px;
+}
+
+.ci-icon { font-size: 24px; }
+.ci-text { text-align: left; }
+.ci-label { font-size: 11px; color: #555; }
+.ci-value { font-size: 14px; font-weight: 600; color: #fff; }
+
+.cta-note {
+  margin-top: 20px; font-size: 12px; color: #444;
+  line-height: 1.6;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  border-top: 1px solid var(--fb-border);
+  padding: 24px;
+  text-align: center;
+  font-size: 12px;
+  color: #333;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .warranty-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 26px; }
+  .hero-stats { gap: 20px; }
+  .cta-card { padding: 32px 20px; }
+  .contact-cards { flex-direction: column; align-items: center; }
+}
+
+@media (max-width: 480px) {
+  .products-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="avatar">哈</div>
+    <div>
+      <div class="brand-name">哈哈互动</div>
+      <div class="brand-sub">Facebook账号资源专家</div>
+    </div>
+    <div class="header-right">
+      <a href="https://t.me/hych666" class="header-contact" target="_blank">💬 TG: @hych666</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">🔥 专注海外Facebook账号资源 · 源头供货商</div>
+  <h1>海外 Facebook 账号<br>一站式供应</h1>
+  <p>三不限户 · 三解号 · BM · 主页 · 个号<br>全品类现货，品质保障，售后可靠</p>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">5000+</div><div class="stat-label">月均交付量</div></div>
+    <div class="stat"><div class="stat-num">99.8%</div><div class="stat-label">交付成功率</div></div>
+    <div class="stat"><div class="stat-num">24h</div><div class="stat-label">极速发货</div></div>
+    <div class="stat"><div class="stat-num">7×24h</div><div class="stat-label">售后响应</div></div>
+  </div>
+  <div class="hero-btns">
+    <a href="https://t.me/hych666" class="btn btn-tg" target="_blank">💬 TG: @hych666</a>
+    <a href="#contact" class="btn btn-secondary">📩 了解价格 & 咨询</a>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section">
+  <div class="section-title">🎯 产品中心</div>
+  <div class="products-grid">
+
+    <div class="product-card">
+      <div class="product-icon" style="background:linear-gradient(135deg,rgba(24,119,242,0.2),rgba(24,119,242,0.05))">🌐</div>
+      <h3>海外三不限户</h3>
+      <div class="product-desc">美国 / 东南亚 / 欧洲多地区<br>不限额 · 不限主页 · 不限域名</div>
+      <div class="product-tags">
+        <span class="tag">美国户</span>
+        <span class="tag">东南亚户</span>
+        <span class="tag">欧洲户</span>
+      </div>
+      <div class="price-hint">添加客服咨询价格</div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-icon" style="background:linear-gradient(135deg,rgba(66,183,42,0.2),rgba(66,183,42,0.05))">🔓</div>
+      <h3>三解号</h3>
+      <div class="product-desc">已解封 · 已解限 · 已解审<br>三解状态，直接使用无忧</div>
+      <div class="product-tags">
+        <span class="tag">已三解</span>
+        <span class="tag">即买即用</span>
+        <span class="tag">稳定耐用</span>
+      </div>
+      <div class="price-hint">添加客服咨询价格</div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-icon" style="background:linear-gradient(135deg,rgba(255,215,0,0.2),rgba(255,215,0,0.05))">🏢</div>
+      <h3>BM 企业户</h3>
+      <div class="product-desc">商务管理平台账号<br>支持多广告账户管理</div>
+      <div class="product-tags">
+        <span class="tag">企业BM</span>
+        <span class="tag">原生BM</span>
+        <span class="tag">过户服务</span>
+      </div>
+      <div class="price-hint">添加客服咨询价格</div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-icon" style="background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,212,255,0.05))">📄</div>
+      <h3>公共主页 / 授权号</h3>
+      <div class="product-desc">高权重公共主页<br>已认证 · 高粉 · 授权稳定</div>
+      <div class="product-tags">
+        <span class="tag">高权重</span>
+        <span class="tag">已认证</span>
+        <span class="tag">授权稳定</span>
+      </div>
+      <div class="price-hint">添加客服咨询价格</div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-icon" style="background:linear-gradient(135deg,rgba(138,43,226,0.2),rgba(138,43,226,0.05))">👤</div>
+      <h3>个人号（个号）</h3>
+      <div class="product-desc">真实权重号 · 耐用号 · 成品号<br>含资料 · 带邮箱 · 带双重验证</div>
+      <div class="product-tags">
+        <span class="tag">真实权重</span>
+        <span class="tag">耐用稳定</span>
+        <span class="tag">成品直登</span>
+      </div>
+      <div class="price-hint">添加客服咨询价格</div>
+    </div>
+
+    <div class="product-card" style="background:linear-gradient(135deg,rgba(24,119,242,0.07),rgba(0,212,255,0.04));border-color:rgba(24,119,242,0.25)">
+      <div class="product-icon" style="background:linear-gradient(135deg,rgba(24,119,242,0.3),rgba(0,212,255,0.2))">⚡</div>
+      <h3>批量定制 / 批发</h3>
+      <div class="product-desc">大批量采购专属报价<br>支持定制化需求，长期合作</div>
+      <div class="product-tags">
+        <span class="tag" style="background:rgba(24,119,242,0.2);color:#4a9eff;border-color:rgba(24,119,242,0.4)">量大从优</span>
+        <span class="tag">定制服务</span>
+        <span class="tag">长期合作</span>
+      </div>
+      <div class="price-hint">添加客服咨询价格</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- AFTER-SALES -->
+<section class="section">
+  <div class="section-title">🛡️ 售后政策</div>
+  <div class="warranty-grid">
+
+    <div class="warranty-card green">
+      <div class="warranty-icon">✅</div>
+      <div class="warranty-title">24小时内户死了</div>
+      <div class="warranty-desc">
+        上广告后<span class="highlight-green">24小时内</span>账户出现问题死亡<br><br>
+        <strong style="color:#42b72a;font-size:15px">可免费补发一次账号</strong>
+      </div>
+    </div>
+
+    <div class="warranty-card yellow">
+      <div class="warranty-icon">🔄</div>
+      <div class="warranty-title">3天内不消耗</div>
+      <div class="warranty-desc">
+        拿到账号后<span class="highlight-yellow">3天内</span>广告无法正常消耗<br><br>
+        <strong style="color:#FFD700;font-size:15px">可申请更换一次账号</strong>
+      </div>
+    </div>
+
+    <div class="warranty-card red">
+      <div class="warranty-icon">⛔</div>
+      <div class="warranty-title">24小时内暴力大批量上广告</div>
+      <div class="warranty-desc">
+        24小时内暴力大批量上广告导致账号被封<br><br>
+        <strong style="color:#ff4757;font-size:15px">不补！请合理控制上广告节奏</strong>
+      </div>
+    </div>
+
+  </div>
+  <p style="margin-top:20px;font-size:13px;color:#3a3a5a;text-align:center;line-height:1.6">
+    💡 合理使用账号，降低风控风险，保障长久稳定运营。如有疑问，欢迎随时咨询客服。
+  </p>
+</section>
+
+<!-- WHY US -->
+<section class="section">
+  <div class="section-title">💎 为什么选择我们</div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+    <div style="background:var(--fb-card);border:1px solid var(--fb-border);border-radius:12px;padding:20px 16px;text-align:center">
+      <div style="font-size:28px;margin-bottom:10px">🚚</div>
+      <div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:6px">24h极速发货</div>
+      <div style="font-size:12px;color:#6070a0;line-height:1.5">付款后24小时内完成交付，急单可加急</div>
+    </div>
+    <div style="background:var(--fb-card);border:1px solid var(--fb-border);border-radius:12px;padding:20px 16px;text-align:center">
+      <div style="font-size:28px;margin-bottom:10px">✅</div>
+      <div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:6px">品质保障</div>
+      <div style="font-size:12px;color:#6070a0;line-height:1.5">每一账号经过严格检测，到手即用</div>
+    </div>
+    <div style="background:var(--fb-card);border:1px solid var(--fb-border);border-radius:12px;padding:20px 16px;text-align:center">
+      <div style="font-size:28px;margin-bottom:10px">🔧</div>
+      <div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:6px">售后可靠</div>
+      <div style="font-size:12px;color:#6070a0;line-height:1.5">非人为问题免费更换，售后有保障</div>
+    </div>
+    <div style="background:var(--fb-card);border:1px solid var(--fb-border);border-radius:12px;padding:20px 16px;text-align:center">
+      <div style="font-size:28px;margin-bottom:10px">💰</div>
+      <div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:6px">价格透明</div>
+      <div style="font-size:12px;color:#6070a0;line-height:1.5">明码标价无套路，支持担保交易</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT CTA -->
+<section class="cta-section" id="contact">
+  <div class="cta-card">
+    <h2>📩 咨询 & 报价</h2>
+    <p>告知需要的账号类型 + 数量，即时获取最新报价</p>
+
+    <div class="cta-btns">
+      <a href="https://t.me/hych666" class="btn btn-tg" target="_blank">💬 TG: @hych666</a>
+      <a href="wechat:hych88_" class="btn btn-wechat">💚 微信：hych88_</a>
+    </div>
+
+    <div class="contact-cards">
+      <div class="contact-item">
+        <div class="ci-icon">💬</div>
+        <div class="ci-text">
+          <div class="ci-label">Telegram</div>
+          <div class="ci-value">@hych666</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="ci-icon">💚</div>
+        <div class="ci-text">
+          <div class="ci-label">微信</div>
+          <div class="ci-value">hych88_</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="ci-icon">📱</div>
+        <div class="ci-text">
+          <div class="ci-label">WhatsApp</div>
+          <div class="ci-value">添加 TG / 微信详聊</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="cta-note">
+      ⚠️ 下单前请务必确认账号类型、数量，我们将提供最优报价<br>
+      💡 推荐通过 Telegram 添加，响应更快，24h 在线
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 哈哈互动 | 海外Facebook账号资源专家 | 专注服务 · 品质保障</p>
+</footer>
+
+</body>
+</html>
